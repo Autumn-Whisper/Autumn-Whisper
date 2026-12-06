@@ -39,7 +39,9 @@
 ### 🧩 Open Source
 
 - **[Wox.Plugin.Zen](https://github.com/Autumn-Whisper/Wox.Plugin.Zen)** — Native Wox v2 plugin for Zen Browser (Spaces, Essentials, Pinned Tabs, Folders, Open Tabs, Bookmarks & History), published in the official Wox Plugin Store.
-- **Contributions** — Active contributor to [Wox](https://github.com/Wox-launcher/Wox) and [zanadir](https://github.com/MustacheCase/zanadir), and co-author of research implementations under [WanyuGroup](https://github.com/WanyuGroup).
+- **[Wox.Plugin.1Password](https://github.com/Autumn-Whisper/Wox.Plugin.1Password)** — Native Wox v2 plugin for 1Password (vault search, concealed clipboard copy for passwords/usernames/2FA OTP via official CLI, and offline password generator), published in the official Wox Plugin Store.
+- **[Wox.Plugin.Antigravity](https://github.com/Autumn-Whisper/Wox.Plugin.Antigravity)** — Native Wox v2 plugin for Antigravity Desktop App (FTS5 full-text conversation search, active agent monitoring, workspaces, artifacts, skills & plugins), published in the official Wox Plugin Store.
+- **Contributions** — Active contributor to [Wox](https://github.com/Wox-launcher/Wox) (including the built-in Antigravity CLI AI provider) and [zanadir](https://github.com/MustacheCase/zanadir), and co-author of research implementations under [WanyuGroup](https://github.com/WanyuGroup).
 
 ---
 
