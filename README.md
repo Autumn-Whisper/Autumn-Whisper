@@ -7,7 +7,7 @@
   <a href="mailto:dsai-xu.sun@connect.polyu.hk"><img src="https://img.shields.io/badge/Email-dsai--xu.sun%40connect.polyu.hk-blue?style=flat-square&logo=gmail&logoColor=white" alt="PolyU DSAI Email" /></a>
   <a href="mailto:yeluo.sun@connect.polyu.hk"><img src="https://img.shields.io/badge/Email-yeluo.sun%40connect.polyu.hk-blue?style=flat-square&logo=gmail&logoColor=white" alt="PolyU Email" /></a>
   <br />
-  <a href="mailto:xu.sun@nemuslab.com"><img src="https://img.shields.io/badge/Email-xu.sun%40nemuslab.com-blue?style=flat-square&logo=gmail&logoColor=white" alt="nemuslab Email" /></a>
+  <a href="mailto:xu.sun@nemuslab.com"><img src="https://img.shields.io/badge/Email-xu.sun%40nemuslab.com-blue?style=flat-square&logo=gmail&logoColor=white" alt="Nemus Lab Email" /></a>
   <a href="mailto:yeluo@hyfmwzs.com"><img src="https://img.shields.io/badge/Email-yeluo%40hyfmwzs.com-blue?style=flat-square&logo=gmail&logoColor=white" alt="Personal Email" /></a>
 </p>
 
@@ -18,7 +18,7 @@
 - 🎓 **MPhil Student** in **Data Science and Artificial Intelligence (DSAI)** at **The Hong Kong Polytechnic University** (*EvoX Group*, supervised by Prof. Ran Cheng)
   - BSc (Hons) in Computer Science, PolyU (2022 – 2026) · Former Research Assistant (2024 – 2026)
 - 🔬 Research interests: **AI for Science** · **Explainable & Neuro-Symbolic AI** · **AI Agents & Systems**
-- 🚀 Founder @ **nemuslab** — building AI infrastructure, agent systems, and developer tools
+- 🚀 Founder @ **Nemus Lab** — building AI infrastructure, agent systems, and developer tools
 - 📝 Co-authored papers at **NeurIPS 2026**, **ICML 2026**, and **Computers & Graphics**, plus a granted Chinese invention patent (**CN 119181139 B**)
 
 ---
